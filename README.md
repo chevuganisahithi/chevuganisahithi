@@ -1,4 +1,7 @@
 # 💫 About Me:
+I am Chevugani Sahithi, an Integrated M.Tech Computer Science Engineering (AI & ML) student at VIT with strong proficiency in Python, C++, and Java, and a solid foundation in data structures, object-oriented design, and core software engineering principles. I have worked on both individual and team-based projects, where I contributed to design, development, debugging, and optimization of solutions.
+
+My experience includes building responsive web applications using HTML, CSS, and JavaScript, along with applying machine learning fundamentals such as data preprocessing and model evaluation. I am comfortable working independently to take ownership of tasks, as well as collaborating in teams to deliver structured, scalable, and user-focused outcomes. I value clean code, logical problem-solving, and continuous learning, and I aim to grow as a strong, reliable software engineer
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chevugani sahithi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chevuganisahithi@gmail.com) 
