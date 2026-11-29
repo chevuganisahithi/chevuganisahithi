@@ -1,28 +1,451 @@
-# 💫 About Me:
-I am Chevugani Sahithi, an Integrated M.Tech Computer Science Engineering (AI & ML) student at VIT with strong proficiency in Python, C++, and Java, and a solid foundation in data structures, object-oriented design, and core software engineering principles. I have worked on both individual and team-based projects, where I contributed to design, development, debugging, and optimization of solutions.
+```{=html}
+<!--
+CHEVUGANI SAHITHI | GITHUB PROFILE README
+1. Create a PUBLIC repository whose name exactly matches your GitHub username.
+2. Upload this README.md and the assets/profile.jpg file (keep the folder structure).
+3. Replace YOUR_GITHUB_USERNAME below with your actual GitHub username.
+-->
+```
+::: {align="center"}
+`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:9B8AFB,100:FFC6D9&height=210&section=header&text=Chevugani%20Sahithi&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20APPLIED%20AI&descAlignY=62&descSize=16" width="100%" alt="Chevugani Sahithi — Software Engineering and Applied AI"/>`{=html}
 
-My experience includes building responsive web applications using HTML, CSS, and JavaScript, along with applying machine learning fundamentals such as data preprocessing and model evaluation. I am comfortable working independently to take ownership of tasks, as well as collaborating in teams to deliver structured, scalable, and user-focused outcomes. I value clean code, logical problem-solving, and continuous learning, and I aim to grow as a strong, reliable software engineer
+`<br/>`{=html}
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chevugani sahithi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chevuganisahithi@gmail.com) 
+`<img src="assets/profile.jpg" width="210" alt="Professional portrait of Chevugani Sahithi"/>`{=html}
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dgraph](https://img.shields.io/badge/dgraph-%23E50695.svg?style=for-the-badge&logo=dgraph&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Crystal](https://img.shields.io/badge/crystal-%23000000.svg?style=for-the-badge&logo=crystal&logoColor=white) ![Fortran](https://img.shields.io/badge/Fortran-%23734F96.svg?style=for-the-badge&logo=fortran&logoColor=white) ![Objective-C](https://img.shields.io/badge/OBJECTIVE--C-%233A95E3.svg?style=for-the-badge&logo=apple&logoColor=white) ![ReScript](https://img.shields.io/badge/rescript-%2314162c?style=for-the-badge&logo=rescript&logoColor=e34c4c) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![OCaml](https://img.shields.io/badge/OCaml-%23E98407.svg?style=for-the-badge&logo=ocaml&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AssemblyScript](https://img.shields.io/badge/assembly%20script-%23000000.svg?style=for-the-badge&logo=assemblyscript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Nix](https://img.shields.io/badge/NIX-5277C3.svg?style=for-the-badge&logo=NixOS&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Zig](https://img.shields.io/badge/Zig-%23F7A41D.svg?style=for-the-badge&logo=zig&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Glitch](https://img.shields.io/badge/glitch-%233333FF.svg?style=for-the-badge&logo=glitch&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Codeberg](https://img.shields.io/badge/Codeberg-2185D0?style=for-the-badge&logo=Codeberg&logoColor=white) ![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Linode](https://img.shields.io/badge/linode-00A95C?style=for-the-badge&logo=linode&logoColor=white) ![Vultr](https://img.shields.io/badge/Vultr-007BFC.svg?style=for-the-badge&logo=vultr) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Mosquitto](https://img.shields.io/badge/mosquitto-%233C5280.svg?style=for-the-badge&logo=eclipsemosquitto&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Analogue](https://img.shields.io/badge/Analogue-1A1A1A?style=for-the-badge&logo=Analogue&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Crowdin](https://img.shields.io/badge/Crowdin-2E3340.svg?style=for-the-badge&logo=Crowdin&logoColor=white) ![CodeCov](https://img.shields.io/badge/codecov-%23ff0077.svg?style=for-the-badge&logo=codecov&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=for-the-badge&logo=cypress&logoColor=058a5e) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Gitee](https://img.shields.io/badge/Gitee-C71D23?style=for-the-badge&logo=gitee&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=for-the-badge&logo=gitpod&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Sketch](https://img.shields.io/badge/Sketch-FFB387?style=for-the-badge&logo=sketch&logoColor=black) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Proto.io](https://img.shields.io/badge/Proto.io-161637?style=for-the-badge&logo=proto.io&logoColor=00e5ff) ![Adobe Dreamweaver](https://img.shields.io/badge/Adobe%20Dreamweaver-FF61F6.svg?style=for-the-badge&logo=Adobe%20Dreamweaver&logoColor=white) ![Arango DB](https://img.shields.io/badge/ArangoDB-DDE072?style=for-the-badge&logo=arangodb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Single Store](https://img.shields.io/badge/Single%20Store-AA00FF?style=for-the-badge&logo=singlestore&logoColor=white) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache Flink](https://img.shields.io/badge/Apache%20Flink-E6526F?style=for-the-badge&logo=Apache%20Flink&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Remix](https://img.shields.io/badge/remix-%23000.svg?style=for-the-badge&logo=remix&logoColor=white) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) ![Buefy](https://img.shields.io/badge/Buefy-7957D5?style=for-the-badge&logo=buefy&logoColor=48289E) ![AdonisJS](https://img.shields.io/badge/adonisjs-%23220052.svg?style=for-the-badge&logo=adonisjs&logoColor=white) ![Jasmine](https://img.shields.io/badge/jasmine-%238A4182.svg?style=for-the-badge&logo=jasmine&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-%23005C0F.svg?style=for-the-badge&logo=Thymeleaf&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Gulp](https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=for-the-badge&logo=ant-design&logoColor=white) ![Apollo-GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Filament](https://img.shields.io/badge/Filament-FFAA00?style=for-the-badge&logoColor=%23000000) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![UnoCSS](https://img.shields.io/badge/unocss-333333.svg?style=for-the-badge&logo=unocss&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=chevuganisahithi&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=chevuganisahithi&theme=shadow_blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=chevuganisahithi&theme=shadow_blue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+# CHEVUGANI SAHITHI
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=chevuganisahithi&theme=shadow_red&no-frame=false&no-bg=false&margin-w=4)
+### Integrated M.Tech • Computer Science & Engineering (Artificial Intelligence)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+**VIT Bhopal University** · 2024--2029 (Expected) · CGPA: 8+
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=chevuganisahithi&limit=5&theme=dark&combine_all_yearly_contributions=true)
+```{=html}
+<p>
+```
+`<a href="https://www.linkedin.com/in/chevuganisahithi/put">`{=html}`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>`{=html}`</a>`{=html}
+`<a href="mailto:Chevuganisahithi@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>`{=html}`</a>`{=html}
+`<a href="https://nexoraai-wheat.vercel.app/">`{=html}`<img src="https://img.shields.io/badge/NEXORA_AI-Live_Demo-635BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="NEXORA AI"/>`{=html}`</a>`{=html}
+`<a href="https://github.com/YOUR_GITHUB_USERNAME">`{=html}`<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>`{=html}`</a>`{=html}
+```{=html}
+</p>
+```
+`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B79F7&center=true&vCenter=true&width=720&lines=Applied+AI+%26+Machine+Learning;Software+Development+%26+Web+Technologies;Building+useful+products+through+continuous+learning" alt="Typing animation"/>`{=html}
 
----
-[![](https://visitcount.itsvg.in/api?id=chevuganisahithi&icon=2&color=0)](https://visitcount.itsvg.in)
+`<img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML%20%7C%20Software%20Engineering-8B79F7?style=flat-square"/>`{=html}
+`<img src="https://img.shields.io/badge/Location-India-EC8DB5?style=flat-square"/>`{=html}
+`<img src="https://img.shields.io/badge/Open_to-Internship%20Opportunities-269B72?style=flat-square"/>`{=html}
+:::
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+------------------------------------------------------------------------
+
+## 👩‍💻 About Me
+
+I'm an Artificial Intelligence-focused Integrated M.Tech student at
+**VIT Bhopal University**, interested in building practical software
+solutions and user-focused AI applications. My experience includes
+front-end development tasks, academic machine-learning work, and a
+civic-tech concept developed for the AWS AI for Bharat Hackathon.
+
+I enjoy learning by building, exploring new technologies, and turning
+problem statements into clear, usable applications.
+
+-   🎓 Pursuing Integrated M.Tech in **CSE (Artificial Intelligence)**
+    --- 2024--2029 (Expected).
+-   💻 Foundations in Python, C, C++, Java, data structures, OOP, DBMS,
+    and web technologies.
+-   🤖 Exploring Generative AI, LLM fundamentals, prompt engineering,
+    embeddings, RAG, and AI agents.
+-   🌐 Built and deployed **NEXORA AI**, a conversational coding and
+    learning assistant.
+-   🏆 **Top Innovator** --- AI for Bharat Hackathon; shortlisted for
+    the Prototype Development Phase.
+-   🎯 Interested in AI/ML, Python development, and software engineering
+    internships.
+
+> **My approach:** Learn continuously, build thoughtfully, and create
+> technology that solves meaningful problems.
+
+## ✨ Featured Projects
+
+```{=html}
+<table>
+```
+```{=html}
+<tr>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+```{=html}
+<h3>
+```
+🤖 NEXORA AI
+```{=html}
+</h3>
+```
+`<strong>`{=html}Conversational Coding & Learning
+Assistant`</strong>`{=html}
+```{=html}
+<p>
+```
+A deployed chatbot experience designed as an approachable coding
+companion, with entry points for debugging guidance, concept
+explanations, practice challenges, and study conversations.
+```{=html}
+</p>
+```
+```{=html}
+<p>
+```
+`<code>`{=html}Conversational AI`</code>`{=html} `<code>`{=html}Web
+Application`</code>`{=html} `<code>`{=html}Vercel`</code>`{=html}
+```{=html}
+</p>
+```
+`<a href="https://nexoraai-wheat.vercel.app/">`{=html}↗ Explore the live
+application`</a>`{=html}
+```{=html}
+</td>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+```{=html}
+<h3>
+```
+💳 Credit Card Fraud Detection
+```{=html}
+</h3>
+```
+`<strong>`{=html}Team Academic Machine-Learning
+Project`</strong>`{=html}
+```{=html}
+<p>
+```
+Studied transaction classification through preprocessing, feature
+scaling, train-test splitting, and comparison of Logistic Regression,
+Decision Tree, Random Forest, KNN, Naïve Bayes, and a hybrid model.
+```{=html}
+</p>
+```
+```{=html}
+<p>
+```
+`<code>`{=html}Python`</code>`{=html}
+`<code>`{=html}Pandas`</code>`{=html}
+`<code>`{=html}NumPy`</code>`{=html} `<code>`{=html}Machine
+Learning`</code>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p>
+```
+Evaluated model behaviour using confusion matrices, accuracy, precision,
+recall, and F1-score. The team report identified Random Forest as the
+strongest balanced performer in its reported experiments.
+```{=html}
+</p>
+```
+```{=html}
+</td>
+```
+```{=html}
+</tr>
+```
+```{=html}
+<tr>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+```{=html}
+<h3>
+```
+🇮🇳 Responsible India Platform
+```{=html}
+</h3>
+```
+`<strong>`{=html}Civic-Tech Concept · AWS AI for Bharat
+Hackathon`</strong>`{=html}
+```{=html}
+<p>
+```
+A citizen-focused platform proposal for awareness, responsible issue
+reporting with photo/location details, status visibility, and
+AI-assisted report validation with human/authority review.
+```{=html}
+</p>
+```
+```{=html}
+<p>
+```
+`<code>`{=html}Civic Technology`</code>`{=html}
+`<code>`{=html}Generative AI Concept`</code>`{=html}
+`<code>`{=html}AWS`</code>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p>
+```
+🏆 Top Innovator --- shortlisted for the Prototype Development Phase.
+```{=html}
+</p>
+```
+```{=html}
+</td>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+```{=html}
+<h3>
+```
+🚚 Delivery Agent Management System
+```{=html}
+</h3>
+```
+`<strong>`{=html}Web Application Interface`</strong>`{=html}
+```{=html}
+<p>
+```
+Created an interface for organizing delivery assignments and presenting
+task-tracking information through a straightforward workflow.
+```{=html}
+</p>
+```
+```{=html}
+<p>
+```
+`<code>`{=html}HTML`</code>`{=html} `<code>`{=html}CSS`</code>`{=html}
+`<code>`{=html}JavaScript`</code>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+</td>
+```
+```{=html}
+</tr>
+```
+```{=html}
+<tr>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+```{=html}
+<h3>
+```
+🧾 Automated Bill Generator
+```{=html}
+</h3>
+```
+`<strong>`{=html}Billing & Invoice Application`</strong>`{=html}
+```{=html}
+<p>
+```
+Built a billing application intended to structure billing inputs,
+automate calculation steps, and generate invoices.
+```{=html}
+</p>
+```
+```{=html}
+<p>
+```
+`<code>`{=html}Python`</code>`{=html}
+`<code>`{=html}Java`</code>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+</td>
+```
+```{=html}
+<td width="50%" valign="top">
+```
+```{=html}
+<h3>
+```
+🎨 Front-End Portfolio & Mini Projects
+```{=html}
+</h3>
+```
+`<strong>`{=html}Responsive Web Experiences`</strong>`{=html}
+```{=html}
+<p>
+```
+Created a personal portfolio and browser-based interfaces including a
+tourism landing page, image slider, calculator, greeting generator, and
+interactive colour-change controls.
+```{=html}
+</p>
+```
+```{=html}
+<p>
+```
+`<code>`{=html}HTML5`</code>`{=html} `<code>`{=html}CSS3`</code>`{=html}
+`<code>`{=html}JavaScript`</code>`{=html} `<code>`{=html}Bulma
+CSS`</code>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+</td>
+```
+```{=html}
+</tr>
+```
+```{=html}
+</table>
+```
+```{=html}
+<p align="center">
+```
+`<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">`{=html}
+`<img src="https://img.shields.io/badge/Explore_My_Repositories-View_Projects-8B79F7?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>`{=html}
+`</a>`{=html}
+```{=html}
+</p>
+```
+## 💼 Experience
+
+### Web Developer Intern --- Cognifyz Technologies
+
+-   Developed responsive front-end pages and interactive web components
+    using HTML, CSS, JavaScript, and Bulma CSS.
+-   Completed practical implementation tasks including a responsive
+    portfolio page, content-focused webpage, calculator, image slider,
+    greeting interface, and interactive colour-change controls.
+-   Applied responsive design principles and practised debugging,
+    task-based implementation, and maintainable front-end coding.
+
+### Data Analyst Intern --- Bluestock Fintech
+
+-   Received an offer for a remote, part-time internship.
+-   Role focused on data analytics in a fintech environment.
+
+## 🧰 Technical Skills
+
+  -----------------------------------------------------------------------
+  Category                            Technologies & Concepts
+  ----------------------------------- -----------------------------------
+  **Programming**                     Python · C · C++ · Java
+                                      (foundational)
+
+  **Computer Science**                Data Structures & Algorithms · OOP
+                                      · DBMS · Algorithm Analysis
+
+  **AI / Machine Learning**           Classification · Data Preprocessing
+                                      · Feature Scaling · Model
+                                      Evaluation · Confusion Matrices ·
+                                      Precision · Recall · F1-score
+
+  **Data Tools**                      Pandas · NumPy
+
+  **Web Development**                 HTML5 · CSS3 · JavaScript ·
+                                      Responsive Web Design · Bulma CSS ·
+                                      REST API concepts (learning)
+
+  **Developer Tools**                 Git · GitHub · Visual Studio Code ·
+                                      Command Line Fundamentals
+
+  **Design**                          UI/UX Fundamentals · Canva · Adobe
+                                      Photoshop
+
+  **Emerging Areas**                  LLM Fundamentals · Prompt
+                                      Engineering · Embeddings · RAG · AI
+                                      Agents · Cloud Fundamentals
+                                      (learning)
+  -----------------------------------------------------------------------
+
+```{=html}
+<p align="center">
+```
+`<img src="https://skillicons.dev/icons?i=python,c,cpp,java,html,css,js,git,github,vscode&theme=light" alt="Technology icons"/>`{=html}
+```{=html}
+</p>
+```
+## 🎓 Education
+
+  -------------------------------------------------------------------------
+  Qualification   Institution                     Year               Result
+  --------------- --------------- -------------------- --------------------
+  Integrated      VIT Bhopal                2024--2029             CGPA: 8+
+  M.Tech --- CSE  University                (Expected) 
+  (AI)                                                 
+
+  Intermediate    Impulse Junior            2022--2024                93.8%
+  --- MPC         College,                             
+                  Hyderabad                            
+
+  SSC             Sri Saraswathi                  2022                87.5%
+                  English Medium                       
+                  High School                          
+  -------------------------------------------------------------------------
+
+## 🏅 Achievement
+
+::: {align="center"}
+`<img src="https://img.shields.io/badge/AI_for_Bharat_Hackathon-TOP_INNOVATOR-8B79F7?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AI for Bharat Top Innovator"/>`{=html}
+:::
+
+Recognized as a **Top Innovator** and shortlisted for the Prototype
+Development Phase. The team developed and submitted a qualified
+prototype using generative AI technologies on AWS, in collaboration with
+Hack2skill.
+
+## 📜 Certifications & Professional Development
+
+-   **Applied Machine Learning in Python** --- University of Michigan
+    (Coursera)
+-   **Advanced Software Engineering Job Simulation** --- Walmart Global
+    Tech (Forage)
+-   **GenAI-Powered Data Analytics Job Simulation** --- Tata (Forage)
+-   **Fundamentals of AI and ML** --- Vityarthi, VIT Bhopal University
+-   **Python Essentials** --- Vityarthi, VIT Bhopal University
+-   **Frame-to-Work: Crack Your Dream Job in Top Companies** --- GUVI ×
+    HCL (Webinar)
+-   **Internship Common Aptitude Test (ICAT)** --- Participation
+    Certificate
+
+## 🤝 Collaboration & Interests
+
+-   Team-based academic project experience in a five-member credit-card
+    fraud-detection project.
+-   Hackathon idea-submission experience focused on problem framing,
+    feasibility, scalability, and social impact.
+-   Professional interests: **Applied AI · Software Engineering ·
+    Generative AI · Web Development · UI/UX · Responsible Technology**.
+
+## 📊 GitHub Dashboard
+
+```{=html}
+<!-- Replace YOUR_GITHUB_USERNAME in the image URLs below with your GitHub username. -->
+```
+::: {align="center"}
+`<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github&bg_color=ffffff&title_color=6C63FF&icon_color=EC8DB5&text_color=333333" alt="GitHub statistics"/>`{=html}
+`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=ffffff&title_color=6C63FF&text_color=333333" alt="Most used languages"/>`{=html}
+:::
+
+::: {align="center"}
+`<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=ffffff&ring=6C63FF&fire=EC8DB5&currStreakLabel=6C63FF&sideLabels=555555&currStreakNum=333333&sideNums=333333&dates=777777" alt="GitHub contribution streak"/>`{=html}
+:::
+
+## 🌐 Connect With Me
+
+::: {align="center"}
+`<a href="https://www.linkedin.com/in/chevuganisahithi/put">`{=html}`<img src="https://img.shields.io/badge/LinkedIn-Chevugani%20Sahithi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>`{=html}`</a>`{=html}
+`<a href="mailto:Chevuganisahithi@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Gmail-Chevuganisahithi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sahithi"/>`{=html}`</a>`{=html}
+`<a href="https://nexoraai-wheat.vercel.app/">`{=html}`<img src="https://img.shields.io/badge/Visit-NEXORA%20AI-635BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="NEXORA AI"/>`{=html}`</a>`{=html}
+
+**Languages:** Telugu · English · Hindi (basic)
+
+`<br/>`{=html}
+
+*"Learning continuously, building creatively, and turning ideas into
+meaningful technology."*
+:::
+
+`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC6D9,50:9B8AFB,100:6C63FF&height=120&section=footer" width="100%" alt="Decorative footer"/>`{=html}
