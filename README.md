@@ -1,451 +1,232 @@
-```{=html}
-<!--
-CHEVUGANI SAHITHI | GITHUB PROFILE README
-1. Create a PUBLIC repository whose name exactly matches your GitHub username.
-2. Upload this README.md and the assets/profile.jpg file (keep the folder structure).
-3. Replace YOUR_GITHUB_USERNAME below with your actual GitHub username.
--->
-```
-::: {align="center"}
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:9B8AFB,100:FFC6D9&height=210&section=header&text=Chevugani%20Sahithi&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%7C%20APPLIED%20AI&descAlignY=62&descSize=16" width="100%" alt="Chevugani Sahithi — Software Engineering and Applied AI"/>`{=html}
+<!-- =========================================================
+     CHEVUGANI SAHITHI | GITHUB PROFILE README
+     Repo name must equal your GitHub username.
+     Replace every YOUR_GITHUB_USERNAME / YOUR_LINKEDIN_USERNAME.
+     Put profile.png inside an /assets folder in the same repo.
+========================================================= -->
 
-`<br/>`{=html}
+<!-- ================= HEADER ================= -->
 
-`<img src="assets/profile.jpg" width="210" alt="Professional portrait of Chevugani Sahithi"/>`{=html}
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:EF93C4,100:F8BBD0&height=200&section=header&text=Chevugani%20Sahithi&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%7C%20Applied%20AI&descAlignY=60&descSize=17" width="100%" alt="Chevugani Sahithi banner"/>
 
-# CHEVUGANI SAHITHI
+<!-- ================= HERO WITH PHOTO ================= -->
 
-### Integrated M.Tech • Computer Science & Engineering (Artificial Intelligence)
-
-**VIT Bhopal University** · 2024--2029 (Expected) · CGPA: 8+
-
-```{=html}
-<p>
-```
-`<a href="https://www.linkedin.com/in/chevuganisahithi/put">`{=html}`<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>`{=html}`</a>`{=html}
-`<a href="mailto:Chevuganisahithi@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>`{=html}`</a>`{=html}
-`<a href="https://nexoraai-wheat.vercel.app/">`{=html}`<img src="https://img.shields.io/badge/NEXORA_AI-Live_Demo-635BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="NEXORA AI"/>`{=html}`</a>`{=html}
-`<a href="https://github.com/YOUR_GITHUB_USERNAME">`{=html}`<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>`{=html}`</a>`{=html}
-```{=html}
+<p align="center">
+  <img src="assets/profile.png" width="170" alt="Chevugani Sahithi"/>
 </p>
-```
-`<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=8B79F7&center=true&vCenter=true&width=720&lines=Applied+AI+%26+Machine+Learning;Software+Development+%26+Web+Technologies;Building+useful+products+through+continuous+learning" alt="Typing animation"/>`{=html}
 
-`<img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML%20%7C%20Software%20Engineering-8B79F7?style=flat-square"/>`{=html}
-`<img src="https://img.shields.io/badge/Location-India-EC8DB5?style=flat-square"/>`{=html}
-`<img src="https://img.shields.io/badge/Open_to-Internship%20Opportunities-269B72?style=flat-square"/>`{=html}
-:::
+<h2 align="center">Chevugani Sahithi</h2>
 
-------------------------------------------------------------------------
+<p align="center">
+  <b>Integrated M.Tech Student, CSE (Artificial Intelligence) · VIT Bhopal University</b><br/>
+  Building practical AI applications and clean, responsive web experiences.
+</p>
 
-## 👩‍💻 About Me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Applied+AI+%26+Machine+Learning;Software+Engineering+%26+Web+Development;Learning+%7C+Building+%7C+Growing" alt="Typing animation"/>
+</p>
 
-I'm an Artificial Intelligence-focused Integrated M.Tech student at
-**VIT Bhopal University**, interested in building practical software
-solutions and user-focused AI applications. My experience includes
-front-end development tasks, academic machine-learning work, and a
-civic-tech concept developed for the AWS AI for Bharat Hackathon.
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:Chevuganisahithi@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-FF69B4?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://nexoraai-wheat.vercel.app/"><img src="https://img.shields.io/badge/NEXORA%20AI-Live%20Demo-F8BBD0?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+</p>
 
-I enjoy learning by building, exploring new technologies, and turning
-problem statements into clear, usable applications.
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20to-AI%2FML%20%26%20Software%20Internships-FF69B4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Location-India-EF93C4?style=flat-square"/>
+</p>
 
--   🎓 Pursuing Integrated M.Tech in **CSE (Artificial Intelligence)**
-    --- 2024--2029 (Expected).
--   💻 Foundations in Python, C, C++, Java, data structures, OOP, DBMS,
-    and web technologies.
--   🤖 Exploring Generative AI, LLM fundamentals, prompt engineering,
-    embeddings, RAG, and AI agents.
--   🌐 Built and deployed **NEXORA AI**, a conversational coding and
-    learning assistant.
--   🏆 **Top Innovator** --- AI for Bharat Hackathon; shortlisted for
-    the Prototype Development Phase.
--   🎯 Interested in AI/ML, Python development, and software engineering
-    internships.
+---
 
-> **My approach:** Learn continuously, build thoughtfully, and create
-> technology that solves meaningful problems.
+## About Me
 
-## ✨ Featured Projects
+I'm an AI-focused Integrated M.Tech student who enjoys turning ideas into working products. I learn by building: from a deployed AI coding assistant to a machine-learning fraud-detection study and a civic-tech hackathon prototype.
 
-```{=html}
+- 🎓 Integrated M.Tech in CSE (Artificial Intelligence), VIT Bhopal, 2024–2029
+- 🤖 Currently exploring Generative AI, Prompt Engineering, RAG and AI Agents
+- 💻 Strengthening Data Structures, Algorithms and full-stack fundamentals
+- 🏆 **Top Innovator**, AI for Bharat Hackathon (Prototype Development Phase)
+- 🎯 Looking for AI / ML and Software Development internships
+
+> *Goal: build intelligent, useful and impactful technology through continuous learning and hands-on development.*
+
+---
+
+## Featured Projects
+
 <table>
-```
-```{=html}
 <tr>
-```
-```{=html}
 <td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-🤖 NEXORA AI
-```{=html}
-</h3>
-```
-`<strong>`{=html}Conversational Coding & Learning
-Assistant`</strong>`{=html}
-```{=html}
-<p>
-```
-A deployed chatbot experience designed as an approachable coding
-companion, with entry points for debugging guidance, concept
-explanations, practice challenges, and study conversations.
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-`<code>`{=html}Conversational AI`</code>`{=html} `<code>`{=html}Web
-Application`</code>`{=html} `<code>`{=html}Vercel`</code>`{=html}
-```{=html}
-</p>
-```
-`<a href="https://nexoraai-wheat.vercel.app/">`{=html}↗ Explore the live
-application`</a>`{=html}
-```{=html}
+
+### 🤖 NEXORA AI
+**Conversational coding & learning assistant**
+
+A deployed chatbot that makes programming more approachable: debugging guidance, concept explanations, practice challenges and friendly study chats.
+
+`AI` `Web Development` `Vercel`
+
+[🌐 Live Application](https://nexoraai-wheat.vercel.app/)
+
 </td>
-```
-```{=html}
 <td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-💳 Credit Card Fraud Detection
-```{=html}
-</h3>
-```
-`<strong>`{=html}Team Academic Machine-Learning
-Project`</strong>`{=html}
-```{=html}
-<p>
-```
-Studied transaction classification through preprocessing, feature
-scaling, train-test splitting, and comparison of Logistic Regression,
-Decision Tree, Random Forest, KNN, Naïve Bayes, and a hybrid model.
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-`<code>`{=html}Python`</code>`{=html}
-`<code>`{=html}Pandas`</code>`{=html}
-`<code>`{=html}NumPy`</code>`{=html} `<code>`{=html}Machine
-Learning`</code>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-Evaluated model behaviour using confusion matrices, accuracy, precision,
-recall, and F1-score. The team report identified Random Forest as the
-strongest balanced performer in its reported experiments.
-```{=html}
-</p>
-```
-```{=html}
+
+### 💳 Credit Card Fraud Detection
+**Machine-learning classification (team project)**
+
+Cleaned and normalised transaction data, compared Logistic Regression, Decision Tree, Random Forest, KNN, Naïve Bayes and a hybrid model. Evaluated with confusion matrices, precision, recall and F1-score. Random Forest was the strongest balanced performer.
+
+`Python` `Pandas` `NumPy` `scikit-learn`
+
 </td>
-```
-```{=html}
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
 <td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-🇮🇳 Responsible India Platform
-```{=html}
-</h3>
-```
-`<strong>`{=html}Civic-Tech Concept · AWS AI for Bharat
-Hackathon`</strong>`{=html}
-```{=html}
-<p>
-```
-A citizen-focused platform proposal for awareness, responsible issue
-reporting with photo/location details, status visibility, and
-AI-assisted report validation with human/authority review.
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-`<code>`{=html}Civic Technology`</code>`{=html}
-`<code>`{=html}Generative AI Concept`</code>`{=html}
-`<code>`{=html}AWS`</code>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-🏆 Top Innovator --- shortlisted for the Prototype Development Phase.
-```{=html}
-</p>
-```
-```{=html}
+
+### 🇮🇳 Responsible India Platform
+**Civic-tech concept · AWS AI for Bharat Hackathon**
+
+A citizen-focused platform concept for awareness, responsible reporting with photo and location, status tracking, and AI-assisted report validation alongside human review. Led the team submission.
+
+🏆 *Top Innovator*
+
 </td>
-```
-```{=html}
 <td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-🚚 Delivery Agent Management System
-```{=html}
-</h3>
-```
-`<strong>`{=html}Web Application Interface`</strong>`{=html}
-```{=html}
-<p>
-```
-Created an interface for organizing delivery assignments and presenting
-task-tracking information through a straightforward workflow.
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-`<code>`{=html}HTML`</code>`{=html} `<code>`{=html}CSS`</code>`{=html}
-`<code>`{=html}JavaScript`</code>`{=html}
-```{=html}
-</p>
-```
-```{=html}
+
+### 📦 Delivery Agent Management System
+**Task-tracking web interface**
+
+A clean interface for organising delivery assignments and presenting task information with a simple workflow.
+
+`HTML` `CSS` `JavaScript`
+
 </td>
-```
-```{=html}
 </tr>
-```
-```{=html}
 <tr>
-```
-```{=html}
 <td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-🧾 Automated Bill Generator
-```{=html}
-</h3>
-```
-`<strong>`{=html}Billing & Invoice Application`</strong>`{=html}
-```{=html}
-<p>
-```
-Built a billing application intended to structure billing inputs,
-automate calculation steps, and generate invoices.
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-`<code>`{=html}Python`</code>`{=html}
-`<code>`{=html}Java`</code>`{=html}
-```{=html}
-</p>
-```
-```{=html}
+
+### 🧾 Automated Bill Generator
+**Invoice automation**
+
+Billing application that structures inputs, automates calculations and generates invoices.
+
+`Python` `Java`
+
 </td>
-```
-```{=html}
 <td width="50%" valign="top">
-```
-```{=html}
-<h3>
-```
-🎨 Front-End Portfolio & Mini Projects
-```{=html}
-</h3>
-```
-`<strong>`{=html}Responsive Web Experiences`</strong>`{=html}
-```{=html}
-<p>
-```
-Created a personal portfolio and browser-based interfaces including a
-tourism landing page, image slider, calculator, greeting generator, and
-interactive colour-change controls.
-```{=html}
-</p>
-```
-```{=html}
-<p>
-```
-`<code>`{=html}HTML5`</code>`{=html} `<code>`{=html}CSS3`</code>`{=html}
-`<code>`{=html}JavaScript`</code>`{=html} `<code>`{=html}Bulma
-CSS`</code>`{=html}
-```{=html}
-</p>
-```
-```{=html}
+
+### 🎨 Front-End Portfolio & Mini Projects
+**Responsive browser-based interfaces**
+
+Personal portfolio, tourism landing page, image slider, calculator, greeting generator and colour-change controls.
+
+`HTML` `CSS` `JavaScript` `Bulma`
+
 </td>
-```
-```{=html}
 </tr>
-```
-```{=html}
 </table>
-```
-```{=html}
+
 <p align="center">
-```
-`<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">`{=html}
-`<img src="https://img.shields.io/badge/Explore_My_Repositories-View_Projects-8B79F7?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>`{=html}
-`</a>`{=html}
-```{=html}
+  <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
-```
-## 💼 Experience
 
-### Web Developer Intern --- Cognifyz Technologies
+---
 
--   Developed responsive front-end pages and interactive web components
-    using HTML, CSS, JavaScript, and Bulma CSS.
--   Completed practical implementation tasks including a responsive
-    portfolio page, content-focused webpage, calculator, image slider,
-    greeting interface, and interactive colour-change controls.
--   Applied responsive design principles and practised debugging,
-    task-based implementation, and maintainable front-end coding.
+## Experience
 
-### Data Analyst Intern --- Bluestock Fintech
+**🌐 Web Developer Intern · Cognifyz Technologies**
+- Built responsive front-end pages and interactive components with HTML, CSS, JavaScript and Bulma CSS.
+- Delivered a portfolio page, calculator, image slider and interactive UI controls from task requirements.
+- Practised responsive design, debugging and maintainable front-end code.
 
--   Received an offer for a remote, part-time internship.
--   Role focused on data analytics in a fintech environment.
+**📊 Data Analyst Intern (Offer) · Bluestock Fintech**
+- Received an offer for a remote, part-time data analytics internship in a fintech environment.
 
-## 🧰 Technical Skills
+---
 
-  -----------------------------------------------------------------------
-  Category                            Technologies & Concepts
-  ----------------------------------- -----------------------------------
-  **Programming**                     Python · C · C++ · Java
-                                      (foundational)
+## Technical Skills
 
-  **Computer Science**                Data Structures & Algorithms · OOP
-                                      · DBMS · Algorithm Analysis
+| | |
+|---|---|
+| **Languages** | Python · C · C++ · Java |
+| **Web** | HTML5 · CSS3 · JavaScript · Bulma CSS · Responsive Design |
+| **AI / ML** | Classification · Data Preprocessing · Model Evaluation · Prompt Engineering · RAG · AI Agents |
+| **Data** | Pandas · NumPy |
+| **Core CS** | DSA · OOP · DBMS · Algorithm Analysis |
+| **Tools** | Git · GitHub · VS Code · Linux · Canva · Photoshop |
+| **Learning** | AWS Cloud Fundamentals · REST APIs |
 
-  **AI / Machine Learning**           Classification · Data Preprocessing
-                                      · Feature Scaling · Model
-                                      Evaluation · Confusion Matrices ·
-                                      Precision · Recall · F1-score
-
-  **Data Tools**                      Pandas · NumPy
-
-  **Web Development**                 HTML5 · CSS3 · JavaScript ·
-                                      Responsive Web Design · Bulma CSS ·
-                                      REST API concepts (learning)
-
-  **Developer Tools**                 Git · GitHub · Visual Studio Code ·
-                                      Command Line Fundamentals
-
-  **Design**                          UI/UX Fundamentals · Canva · Adobe
-                                      Photoshop
-
-  **Emerging Areas**                  LLM Fundamentals · Prompt
-                                      Engineering · Embeddings · RAG · AI
-                                      Agents · Cloud Fundamentals
-                                      (learning)
-  -----------------------------------------------------------------------
-
-```{=html}
 <p align="center">
-```
-`<img src="https://skillicons.dev/icons?i=python,c,cpp,java,html,css,js,git,github,vscode&theme=light" alt="Technology icons"/>`{=html}
-```{=html}
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,html,css,js,git,github,vscode,linux,pytorch&theme=light"/>
 </p>
-```
-## 🎓 Education
 
-  -------------------------------------------------------------------------
-  Qualification   Institution                     Year               Result
-  --------------- --------------- -------------------- --------------------
-  Integrated      VIT Bhopal                2024--2029             CGPA: 8+
-  M.Tech --- CSE  University                (Expected) 
-  (AI)                                                 
+---
 
-  Intermediate    Impulse Junior            2022--2024                93.8%
-  --- MPC         College,                             
-                  Hyderabad                            
+## Education
 
-  SSC             Sri Saraswathi                  2022                87.5%
-                  English Medium                       
-                  High School                          
-  -------------------------------------------------------------------------
+| Program | Institution | Year | Score |
+|---|---|---|---|
+| Integrated M.Tech, CSE (AI) | VIT Bhopal University | 2024–2029 (Expected) | CGPA 8+ |
+| Intermediate (MPC) | Impulse Junior College, Hyderabad | 2022–2024 | 93.8% |
+| SSC | Sri Saraswathi English Medium High School | 2022 | 87.5% |
 
-## 🏅 Achievement
+---
 
-::: {align="center"}
-`<img src="https://img.shields.io/badge/AI_for_Bharat_Hackathon-TOP_INNOVATOR-8B79F7?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AI for Bharat Top Innovator"/>`{=html}
-:::
+## Certifications
 
-Recognized as a **Top Innovator** and shortlisted for the Prototype
-Development Phase. The team developed and submitted a qualified
-prototype using generative AI technologies on AWS, in collaboration with
-Hack2skill.
+- 🎓 Applied Machine Learning in Python, University of Michigan (Coursera)
+- 💻 Advanced Software Engineering Job Simulation, Walmart Global Tech (Forage)
+- 🤖 GenAI-Powered Data Analytics Job Simulation, Tata (Forage)
+- 🧠 Fundamentals of AI and ML, Vityarthi, VIT Bhopal
+- 🐍 Python Essentials, Vityarthi, VIT Bhopal
+- 🚀 Frame-to-Work, GUVI × HCL (Webinar)
+- 📜 Internship Common Aptitude Test (ICAT), Participation
 
-## 📜 Certifications & Professional Development
+---
 
--   **Applied Machine Learning in Python** --- University of Michigan
-    (Coursera)
--   **Advanced Software Engineering Job Simulation** --- Walmart Global
-    Tech (Forage)
--   **GenAI-Powered Data Analytics Job Simulation** --- Tata (Forage)
--   **Fundamentals of AI and ML** --- Vityarthi, VIT Bhopal University
--   **Python Essentials** --- Vityarthi, VIT Bhopal University
--   **Frame-to-Work: Crack Your Dream Job in Top Companies** --- GUVI ×
-    HCL (Webinar)
--   **Internship Common Aptitude Test (ICAT)** --- Participation
-    Certificate
+## Achievement
 
-## 🤝 Collaboration & Interests
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20for%20Bharat-Top%20Innovator-FF69B4?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+</p>
 
--   Team-based academic project experience in a five-member credit-card
-    fraud-detection project.
--   Hackathon idea-submission experience focused on problem framing,
-    feasibility, scalability, and social impact.
--   Professional interests: **Applied AI · Software Engineering ·
-    Generative AI · Web Development · UI/UX · Responsible Technology**.
+<p align="center">
+  Shortlisted for the Prototype Development Phase and submitted a qualified generative-AI prototype on AWS, in collaboration with Hack2skill.
+</p>
 
-## 📊 GitHub Dashboard
+---
 
-```{=html}
-<!-- Replace YOUR_GITHUB_USERNAME in the image URLs below with your GitHub username. -->
-```
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github&bg_color=ffffff&title_color=6C63FF&icon_color=EC8DB5&text_color=333333" alt="GitHub statistics"/>`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=ffffff&title_color=6C63FF&text_color=333333" alt="Most used languages"/>`{=html}
-:::
+## GitHub Stats
 
-::: {align="center"}
-`<img width="80%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=ffffff&ring=6C63FF&fire=EC8DB5&currStreakLabel=6C63FF&sideLabels=555555&currStreakNum=333333&sideNums=333333&dates=777777" alt="GitHub contribution streak"/>`{=html}
-:::
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=FFFFFF"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=FFFFFF"/>
+</p>
 
-## 🌐 Connect With Me
+<p align="center">
+  <img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
+</p>
 
-::: {align="center"}
-`<a href="https://www.linkedin.com/in/chevuganisahithi/put">`{=html}`<img src="https://img.shields.io/badge/LinkedIn-Chevugani%20Sahithi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>`{=html}`</a>`{=html}
-`<a href="mailto:Chevuganisahithi@gmail.com">`{=html}`<img src="https://img.shields.io/badge/Gmail-Chevuganisahithi%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Sahithi"/>`{=html}`</a>`{=html}
-`<a href="https://nexoraai-wheat.vercel.app/">`{=html}`<img src="https://img.shields.io/badge/Visit-NEXORA%20AI-635BFF?style=for-the-badge&logo=vercel&logoColor=white" alt="NEXORA AI"/>`{=html}`</a>`{=html}
+<!-- Optional: contribution snake (needs the GitHub Action set up) -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
+</p>
 
-**Languages:** Telugu · English · Hindi (basic)
+---
 
-`<br/>`{=html}
+## Let's Connect
 
-*"Learning continuously, building creatively, and turning ideas into
-meaningful technology."*
-:::
+<p align="center">
+  Happy to connect with developers, AI enthusiasts and recruiters.
+</p>
 
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC6D9,50:9B8AFB,100:6C63FF&height=120&section=footer" width="100%" alt="Decorative footer"/>`{=html}
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:Chevuganisahithi@gmail.com"><img src="https://img.shields.io/badge/Email-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+<p align="center"><i>"Dream big. Start small. Build consistently. Never stop learning."</i></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=110&section=footer" width="100%" alt="Footer"/>
